@@ -7,7 +7,7 @@ city=input("Enter Student City: ")
 email=input("Enter Student Email: ")
 
 #One more adding feature
-phone=int(input("Enter Student Phone Number: ") 
+phone=int(input("Enter Student Phone Number: "))
 
 print("==== Student Details ===")
 print("Student Name:",name)
